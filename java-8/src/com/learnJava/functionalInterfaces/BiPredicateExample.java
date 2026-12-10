@@ -11,8 +11,10 @@ public class BiPredicateExample {
 
     static BiPredicate<Integer,Double> biPredicate = (gradeLevel, gpa) ->  gradeLevel>=3 && gpa >=3.9 ;
 
+    static BiPredicate<Integer,Double> biPredicate1 = (gradeLevel, gpa) ->  gradeLevel>3 && gpa >3.5 ;
+
     static Consumer<Student> consumer = (student) -> {
-            if(biPredicate.test(student.getGradeLevel(),student.getGpa())){
+            if(biPredicate1.test(student.getGradeLevel(),student.getGpa())){
                 System.out.println(student);
             }
     };

@@ -9,7 +9,12 @@ import java.util.List;
 import static java.util.stream.Collectors.toList;
 
 public class StreamsComparatorExample {
+    public static List<Student> sortStudentsByGpaAndName(){
 
+        return  StudentDataBase.getAllStudents().stream()
+                .sorted(Comparator.comparing(Student::getGpa).thenComparing(Student::getName))
+                .collect(toList());
+    }
     public static List<Student> sortStudentsByName(){
 
        return  StudentDataBase.getAllStudents().stream()

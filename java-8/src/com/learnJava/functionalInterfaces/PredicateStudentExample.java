@@ -24,7 +24,7 @@ public class PredicateStudentExample {
 
         studentList.stream()
                 .filter(PredicateStudentExample.p1)
-                .collect(Collectors.toList());
+                .toList();
 
         studentList.forEach((student -> {
             if(p1.test(student)){

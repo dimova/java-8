@@ -30,7 +30,7 @@ public class PredicateAndConsumerExample {
         }
     });
 
-    public void printNameandActivities(List<Student> studentList){
+    public void printNameAndActivities(List<Student> studentList){
 
         studentList.forEach(studentConsumer);
 
@@ -40,7 +40,7 @@ public class PredicateAndConsumerExample {
 
         List<Student> studentList = StudentDataBase.getAllStudents();
 
-        new PredicateAndConsumerExample().printNameandActivities(studentList);
+        new PredicateAndConsumerExample().printNameAndActivities(studentList);
 
     }
 }
