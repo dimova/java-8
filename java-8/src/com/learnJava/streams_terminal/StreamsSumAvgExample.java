@@ -18,11 +18,9 @@ public class StreamsSumAvgExample {
 
     public static double average(){
 
-        double totalNoOfNotebooks = StudentDataBase.getAllStudents()
+        return StudentDataBase.getAllStudents()
                 .stream()
                 .collect(Collectors.averagingInt(Student::getNoteBooks));
-
-        return totalNoOfNotebooks;
     }
 
 

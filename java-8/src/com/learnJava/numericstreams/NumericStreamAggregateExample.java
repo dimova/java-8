@@ -17,14 +17,20 @@ public class NumericStreamAggregateExample {
         System.out.println("Sum : "+ sum);
 
         OptionalInt max = IntStream.rangeClosed(1,50).max();
-        System.out.println(max.isPresent());
-        System.out.println(max.getAsInt());
+        if(max.isPresent()){
+            System.out.println("Maximum is : " + max.getAsInt());
+        }
 
         OptionalLong min = LongStream.rangeClosed(1,50).min();
-        System.out.println(min.getAsLong());
+        if(min.isPresent()){
+            System.out.println("Minimum is : " + min.getAsLong());
+        }
 
         OptionalDouble avg = IntStream.rangeClosed(1,50).average();
-        System.out.println(avg.getAsDouble());
+        if(avg.isPresent()){
+            System.out.println("Average is : " + avg.getAsDouble());
+        }
+
 
     }
 }

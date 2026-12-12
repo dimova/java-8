@@ -22,7 +22,7 @@ public class NumericStreamAsExample {
     public static void main(String[] args) {
 
         System.out.println("asDoubleStream :" + asDoubleStream());
-        System.out.println("asDoubleStream :" + asLongStream());
+        System.out.println("asLongStream :" + asLongStream());
 
     }
 }

@@ -44,6 +44,7 @@ public class StreamsComparatorExample {
 
         System.out.println("Students sorted by GPA Higher to Lower");
         sortStudentsByGpaReversed().forEach(System.out::println);
-
+        System.out.println("Students sorted by GPA and Name");
+        sortStudentsByGpaAndName().forEach(System.out::println);
     }
 }
