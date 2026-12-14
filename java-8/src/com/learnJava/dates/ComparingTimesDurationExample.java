@@ -36,14 +36,14 @@ public class ComparingTimesDurationExample {
 
         /**
          * LocalDate - not supported
-         */
+
 
         LocalDate localDate = LocalDate.now();
         LocalDate localDate1 = LocalDate.of(2018, 8,13);
 
         Duration duration4 = Duration.between(localDate,localDate1);
         System.out.println(duration4.toDays());
-
+         */
 
     }
 }

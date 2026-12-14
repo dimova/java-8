@@ -20,6 +20,7 @@ public class ComparingDatesPeriodExample {
         System.out.println("getMonths : " + period.getMonths()); // results in 0 days (12-01)
 
         Period period1 = Period.ofDays(10);
+        System.out.println("get units: " + period1.getUnits());
         System.out.println("getDays : " + period1.getDays());
         Period period2 = Period.ofYears(20);
         System.out.println("getYears : " + period2.getYears());
